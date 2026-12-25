@@ -128,6 +128,7 @@ ENV QWENPAW_RUNNING_IN_CONTAINER=1
 #   pandoc          docx text extraction (incl. --track-changes=all)
 #   poppler-utils   pdftotext / pdftoppm / pdfinfo (text + image extraction)
 #   qpdf            PDF merge / split / rotate / decrypt / compress
+#   sqlite3         SQLite CLI for local database inspection / scripting
 #   tesseract-ocr   OCR engine behind pytesseract, with eng + zh traineddata
 # -----------------------------------------------------------------------------
 RUN apt-get update && apt-get install -y --fix-missing --no-install-recommends \
@@ -138,6 +139,7 @@ RUN apt-get update && apt-get install -y --fix-missing --no-install-recommends \
     pandoc \
     poppler-utils \
     qpdf \
+    sqlite3 \
     tesseract-ocr \
     tesseract-ocr-eng \
     tesseract-ocr-chi-sim \
